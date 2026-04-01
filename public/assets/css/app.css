@@ -1,0 +1,29 @@
+/* Grid responsive para tarjetas de temas */
+.topics-grid{
+  display:grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (min-width: 768px){
+  .topics-grid{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px){
+  .topics-grid{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.topic-card{
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0,0,0,.04);
+  display:flex;            /* flexbox */
+  flex-direction: column;
+  justify-content: space-between;
+}
